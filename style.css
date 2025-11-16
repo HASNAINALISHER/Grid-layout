@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.treemap {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    width: 95vw;
+    max-width: 1200px;
+    height: 90vh;
+    margin: 20px auto;
+    font-family: sans-serif;
+    color: white;
+}
+
+.block {
+    background-color: #8cc63f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(0.8em, 2vw, 2em);
+    font-weight: bold;
+}
+
+.column-group {
+    display: grid;
+    gap: 10px;
+}
+
+.col-1 {
+    display: block;
+}
+
+.b-1 {
+    height: 100%;
+}
+
+.col-2-3 {
+    grid-template-rows: 2fr 1.5fr;
+}
+
+.col-4-6 {
+    grid-template-rows: 1.3fr 1fr 1.3fr;
+}
+
+.col-7-10 {
+    grid-template-rows: 1.2fr 1fr 1fr 0.8fr;
+}
+
+.col-11-16 {
+    grid-template-rows: 0.8fr 1fr 1.2fr 1.5fr 1fr 0.7fr;
+}
+
+.col-17-28 {
+    grid-template-rows: repeat(12, 1fr);
+    gap: 5px;
+}
